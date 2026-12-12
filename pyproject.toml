@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipseckey-rr-check"
+version = "0.1.0"
+description = "Check one saved IPSECKEY line for precedence, gateway, algorithm, and key."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "ipseckey", "rdata", "rfc4025", "gateway", "checker", "offline"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ipseckey-rr-check"
+Issues = "https://github.com/bde-labs/ipseckey-rr-check/issues"
+
+[project.scripts]
+ipseckey-rr-check = "ipseckey_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["ipseckey_rr_check"]
